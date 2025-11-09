@@ -1,0 +1,21 @@
+{
+  "name": "crud-api",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/muhamadamin1992/crud-api#readme",
+  "bugs": {
+    "url": "https://github.com/muhamadamin1992/crud-api/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/muhamadamin1992/crud-api.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start:dev": "node --watch index.js",
+    "start:prod": "node index.js"
+  }
+}
